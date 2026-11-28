@@ -24,6 +24,8 @@ No energy or power was measured in this work.
 
 ## Rebuild the paper's results (no training)
 
+Note: Before running make, extract gru4/runs.zip into gru4/, and ext/runs/convn_H96_s0.zip into ext/runs/.
+
     pip install -r requirements.txt
     make figure2     # the comparison ladder, from saved results
     make tables      # most other tables and two more figures
