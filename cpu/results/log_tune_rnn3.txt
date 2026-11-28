@@ -1,0 +1,12 @@
+beta 0.2 slope 2.0 val 0.952
+beta 0.35 slope 2.0 val 0.952
+beta 0.2 slope 5.0 val 0.942
+beta 0.35 slope 5.0 val 0.95
+beta 0.2 slope 10.0 val 0.942
+beta 0.35 slope 10.0 val 0.922
+beta 0.5 slope 2.0 val 0.956
+beta 0.65 slope 2.0 val 0.944
+beta 0.5 slope 5.0 val 0.952
+beta 0.65 slope 5.0 val 0.94
+beta 0.5 slope 10.0 val 0.922
+beta 0.65 slope 10.0 val 0.932

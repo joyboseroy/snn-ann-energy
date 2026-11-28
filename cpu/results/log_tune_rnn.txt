@@ -1,0 +1,6 @@
+rnn slope2 spiking val 0.884
+rnn lr3 ann val 0.964
+rnn lr3 spiking val 0.908
+rnn slope2lr spiking val 0.908
+rnn ep80 ann val 0.966
+rnn ep80 spiking val 0.92

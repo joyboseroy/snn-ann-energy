@@ -1,0 +1,6 @@
+lstm slope2 spiking val 0.934
+lstm lr3 ann val 0.956
+lstm lr3 spiking val 0.958
+lstm slope2lr spiking val 0.96
+lstm ep80 ann val 0.952
+lstm ep80 spiking val 0.938

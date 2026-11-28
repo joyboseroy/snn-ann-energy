@@ -1,0 +1,146 @@
+[
+ {
+  "arch": "mlp",
+  "seed": 0,
+  "method": "converted",
+  "pred_ns": 77099.86537742795
+ },
+ {
+  "arch": "mlp",
+  "seed": 0,
+  "method": "rate",
+  "pred_ns": 44728.61117164102
+ },
+ {
+  "arch": "mlp",
+  "seed": 0,
+  "method": "direct",
+  "pred_ns": 23484.645899025225
+ },
+ {
+  "arch": "cnn",
+  "seed": 0,
+  "method": "converted",
+  "pred_ns": 377449.89820406307
+ },
+ {
+  "arch": "cnn",
+  "seed": 0,
+  "method": "rate",
+  "pred_ns": 51414.16138709142
+ },
+ {
+  "arch": "cnn",
+  "seed": 0,
+  "method": "direct",
+  "pred_ns": 42990.90094008886
+ },
+ {
+  "arch": "rnn",
+  "seed": 0,
+  "method": "direct",
+  "pred_ns": 118544.06481840608
+ },
+ {
+  "arch": "lstm",
+  "seed": 0,
+  "method": "direct",
+  "pred_ns": 233598.4772022659
+ },
+ {
+  "arch": "mlp",
+  "seed": 1,
+  "method": "converted",
+  "pred_ns": 44922.3496924052
+ },
+ {
+  "arch": "mlp",
+  "seed": 1,
+  "method": "rate",
+  "pred_ns": 30432.98091824659
+ },
+ {
+  "arch": "mlp",
+  "seed": 1,
+  "method": "direct",
+  "pred_ns": 23532.721959427283
+ },
+ {
+  "arch": "cnn",
+  "seed": 1,
+  "method": "converted",
+  "pred_ns": 860749.2541722502
+ },
+ {
+  "arch": "cnn",
+  "seed": 1,
+  "method": "rate",
+  "pred_ns": 55301.28900485219
+ },
+ {
+  "arch": "cnn",
+  "seed": 1,
+  "method": "direct",
+  "pred_ns": 45835.786375773896
+ },
+ {
+  "arch": "rnn",
+  "seed": 1,
+  "method": "direct",
+  "pred_ns": 120014.71322357628
+ },
+ {
+  "arch": "lstm",
+  "seed": 1,
+  "method": "direct",
+  "pred_ns": 233388.2919863492
+ },
+ {
+  "arch": "mlp",
+  "seed": 2,
+  "method": "converted",
+  "pred_ns": 79870.39864109166
+ },
+ {
+  "arch": "mlp",
+  "seed": 2,
+  "method": "rate",
+  "pred_ns": 45373.56860009687
+ },
+ {
+  "arch": "mlp",
+  "seed": 2,
+  "method": "direct",
+  "pred_ns": 31654.002943525724
+ },
+ {
+  "arch": "cnn",
+  "seed": 2,
+  "method": "converted",
+  "pred_ns": 388395.3895660313
+ },
+ {
+  "arch": "cnn",
+  "seed": 2,
+  "method": "rate",
+  "pred_ns": 55470.93028318307
+ },
+ {
+  "arch": "cnn",
+  "seed": 2,
+  "method": "direct",
+  "pred_ns": 89582.96118395875
+ },
+ {
+  "arch": "rnn",
+  "seed": 2,
+  "method": "direct",
+  "pred_ns": 117943.1652797038
+ },
+ {
+  "arch": "lstm",
+  "seed": 2,
+  "method": "direct",
+  "pred_ns": 231165.74780002935
+ }
+]

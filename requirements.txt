@@ -1,0 +1,13 @@
+# Main experiments
+torch==2.15.0
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+mlxtend==0.25.0
+brian2==2.11.0
+# Checks against other simulators (ext/)
+snntorch==1.0.0
+spikingjelly==2.1.0
+neurobench==2.4.0
+nengo==4.1.0
+nengo-loihi==1.1.0

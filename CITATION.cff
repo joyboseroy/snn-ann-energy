@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and this software."
+title: "snn-ann-energy: code for 'When Does Spiking Computation Save Energy?'"
+type: software
+authors:
+  - family-names: Bose
+    given-names: Joy
+    email: joy.bose@ieee.org
+date-released: 2026-11-28
