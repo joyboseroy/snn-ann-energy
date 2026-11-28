@@ -1,0 +1,13 @@
+Chip or source,Process,Published figure,What it covers and how it was obtained,Kind
+Spiking operation,,,,
+Loihi,14 nm,23.6 per SOP (minimum); 81 per active and 52 per inactive neuron update,"Pre-silicon circuit simulation at 0.75 V, described by the authors as consistent with early chip tests",M
+"TrueNorth, as listed in",28 nm,26 per SOP,"Total energy divided by synaptic operations, 0.775 V",C
+MorphIC,65 nm,30 per SOP above idle; 51 in total,"Chip measurement, 0.8 V; shown for the gap between the two ways of counting",C
+"Tianjic, spiking mode",28 nm,649 billion SOPs per second per watt (1.54 per SOP),Peak efficiency at 300 MHz and 0.85 V,P
+"SpiNNaker, one chip",130 nm,11.3 nJ per synaptic event above idle; chip idles at 0.25 W,Measured on the board; the 0.3 W total of a spiking image classifier includes the idle part,S
+"SpiNNaker, large machine",130 nm,0.60 to 0.63 uJ per synaptic event,"Wall-socket power of the whole system, including supplies and fans, divided by synaptic events of a brain-circuit simulation",S
+Conventional operation,,,,
+8-bit arithmetic,45 nm,0.23 per multiply-accumulate,"Arithmetic only, no memory",M
+"Tianjic, conventional mode",28 nm,1278 billion operations per second per watt (0.78 per operation),Peak; the paper does not say whether a multiply-accumulate counts as one operation or two,P
+"Edge and data-centre accelerators, as listed in",various,2.0 to 5.1 trillion operations per second per watt (about 0.4 to 1.0 per multiply-accumulate); one low-power microcontroller at 0.34 (about 5.9),"Peak ratings, converted here at two operations per multiply-accumulate",P
+SpiNNaker 2,22 nm,2.77 trillion operations per second per watt on 8-bit networks,Measured at 0.5 V; no energy per SOP is given,P

@@ -1,0 +1,23 @@
+,,Spiking GRU divided by:,,,,
+,,"Float,","8-bit,","8-bit,","Smaller 8-bit,","Delta,"
+Spiking GRU,Measure,same width,same width,zeros skipped,equal quality,equal quality
+"512 units, T=1",Operations,-,-,-,4.02,4.83
+2.467 bits,Weight bytes read,-,-,-,4.55,2.91
+,"Time, vector",-,-,-,6.35,4.54
+,"Time, scalar",-,-,-,4.06,4.27
+"256 units, T=2",Operations,0.59,0.59,0.60,3.78,5.15
+2.538 bits,Weight bytes read,0.18,0.70,0.70,4.43,3.61
+,"Time, vector",0.44,1.37,1.38,5.17,4.24
+,"Time, scalar",0.58,0.67,0.69,3.99,4.61
+"256 units, T=1",Operations,0.34,0.34,0.34,1.70,2.04
+2.501 bits,Weight bytes read,0.10,0.40,0.40,1.98,1.27
+,"Time, vector",0.27,0.85,0.85,2.73,1.95
+,"Time, scalar",0.33,0.38,0.39,1.78,1.87
+"128 units, T=1",Operations,0.41,0.41,0.41,1.76,2.08
+2.698 bits,Weight bytes read,0.18,0.74,0.74,3.09,2.08
+,"Time, vector",0.39,0.95,0.94,2.32,1.83
+,"Time, scalar",0.43,0.49,0.48,1.89,1.87
+"64 units, T=1",Operations,0.46,0.46,0.46,1.18,1.05
+2.917 bits,Weight bytes read,0.19,0.75,0.75,1.88,0.75
+,"Time, vector",0.53,1.00,1.00,1.36,0.95
+,"Time, scalar",0.48,0.56,0.56,1.32,0.96

@@ -1,0 +1,10 @@
+Spiking network,Unit,Leak,Threshold theta,Obtained by,Input,Timesteps
+"MLP and CNN, converted",IF,1 (none),1,Conversion,"Pixel values, held",8 to 32
+"MLP and CNN, rate coded",LIF,0.9,1,"Training, k=5",Random spikes,1 or 2
+"MLP and CNN, direct coded",LIF,0.9,1,"Training, k=5",Pixel values,1 or 2
+"RNN, digits by row",LIF,0.5,1,"Training, k=2",Pixel values,1 per row
+"Hybrid LSTM, digits by row",Threshold,none,Learned,"Training, k=5",Pixel values,1 per row
+"RNN, text","Threshold on input, then LIF",Learned per unit,Learned; 1,"Training, k=5",Spikes,1 per character
+"Hybrid LSTM, text",Threshold,none,Learned,"Training, k=5",Spikes,1 per character
+"Transformer, text",LIF,0.9,1; 0.5 after attention,"Training, Equation 9",Real-valued character vectors,"1, 2 or 4"
+"Hybrid GRU, text",Threshold,none,Learned,"Training, k=2",Spikes,1 or 2 per character

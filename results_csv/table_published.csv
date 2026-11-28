@@ -1,0 +1,14 @@
+Study and task,Networks compared,Neuromorphic chip,Conventional chip,Ratio
+"Blouw et al., keyword spotting","Same layer sizes (390-256-256-29), spiking and not","Loihi, 0.27 mJ per inference above idle","Movidius stick, 1.5 mJ",5.6
+,,,"Jetson TX1, 5.6 mJ",21
+,,,"Xeon processor, 6.3 mJ",23
+,,,"Quadro K4000 GPU, 29.8 mJ",110
+"Meyer et al., sequence classification with a state space model",Same model; 8-bit and event-based on the neuromorphic side,"Loihi 2, one step at a time, 0.016 mJ per step","Jetson Orin Nano, one step at a time, 16.1 mJ",about 1000
+,,"Loihi 2, whole sequences, 10.4 mJ","Jetson, convolutional form, one sequence at a time, 26.9 mJ",2.6
+,,"Loihi 2, whole sequences, 10.4 mJ","Jetson, 64 sequences at once, 0.96 mJ",0.09
+"Abreu et al., a 370-million-parameter language model without matrix multiplication (not spiking)",Same model family on both,"Loihi 2, generation, 405 mJ per token","H100 GPU, same model, about 10,000 mJ",about 25
+,,"Loihi 2, reading the prompt, 3.7 mJ per token","H100, 0.9 to 6.1 mJ",0.24 to 1.6
+"Bian and Magno, activity recognition",Spiking against a conventional network from other work,"Loihi, 0.15 mJ","GAP8 microcontroller, 0.41 mJ",2.7
+"SpiNNaker 2, language modelling",Event-based gated recurrent unit,"SpiNNaker 2, 65 mJ","A100 GPU, 1.19 J",about 18
+"SpiNNaker 2, single operations",Conventional operations,"SpiNNaker 2, fully connected layer, 0.064 mJ","A100, 1.33 mJ",21
+,,"SpiNNaker 2, matrix multiplication, 17.1 mJ","A100, 4.18 mJ",0.24

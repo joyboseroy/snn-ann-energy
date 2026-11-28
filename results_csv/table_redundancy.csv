@@ -1,0 +1,7 @@
+Redundancy,Conventional means,Spiking counterpart,Question about spikes,Where tested
+More precision than needed,8-bit weights and values; 1- to 4-bit activations,Messages of one bit,Do fewer bits give the conventional side the same economy?,"Sections 5, 6 and 7"
+Values that are zero,Skipping zero inputs; low-bit activations trained to be sparse,Silent units cause no work,Does silence save more than skipping zeros does?,Sections 6 and 7
+Weights or units not needed,Pruning; narrower layers,The same,How much of a lead is excess size or unused weights?,Pruning: images. Size: Sections 5 and 6
+Values that change little over time,Delta networks,State carried over timesteps,Does saving work over time need spikes?,GRU only (Section 5)
+Work that need not be scheduled,Sparse or change-driven routines and hardware,Spike-driven routines and neuromorphic chips,Is an event cheap enough?,Processor (measured); chips (modelled)
+Waiting and small jobs,Processing in batches; low idle power,Little activity while silent,Is an advantage left for the whole system?,Published data (Section 8)

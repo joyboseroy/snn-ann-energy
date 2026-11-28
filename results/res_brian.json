@@ -1,0 +1,12 @@
+{
+ "T": 32,
+ "images": 100,
+ "neurons_with_equal_count": 51200,
+ "neurons_compared": 51200,
+ "max_abs_output_difference": 0.0,
+ "sops_brian": 322429.16,
+ "sops_torch": 322429.16,
+ "spikes_brian": 2423.78,
+ "acc_brian": 0.92,
+ "acc_torch": 0.92
+}

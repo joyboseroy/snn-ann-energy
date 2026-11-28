@@ -1,0 +1,16 @@
+Spiking network (T),r,d,Tianjic,Loihi,TrueNorth,SpiNNaker
+Matched pairs,,,,,,
+"MLP, converted (8-16)",0.48,0.14,0.86,15.7,14.6,6.3 nJ
+"MLP, trained, rate (1-2)",0.31,0.00,0.48,7.62,8.11,3.5 nJ
+"MLP, trained, direct (1-2)",0.12,0.14,0.22,3.68,3.78,1.6 nJ
+"CNN, converted (16-32)",1.47,0.03,2.33,53.8,39.4,17.1 nJ
+"CNN, trained, rate (1)",0.13,0.00,0.19,3.80,3.28,1.4 nJ
+"CNN, trained, direct (1-2)",0.14,0.03,0.22,4.49,3.70,1.6 nJ
+"Quality not matched: operation counts only, for illustration",,,,,,
+"RNN, digits by row (1)",0.16,0.02,0.25,4.10,4.20,1.8 nJ
+"Hybrid spiking LSTM, digits by row (1)^(assumed mapping)",0.27,0.03,0.43,7.30,7.32,3.2 nJ
+Hybrid spiking LSTM (1)^(assumed mapping),0.40,0.00,0.62,9.86,10.5,4.6 nJ
+Recurrent LIF (1),0.43,0.00,0.66,10.4,11.1,4.8 nJ
+Spiking Transformer (1)^(assumed mapping),0.20,0.00,0.31,5.33,5.30,2.3 nJ
+Spiking Transformer (2)^(assumed mapping),0.46,0.00,0.71,11.9,11.9,5.2 nJ
+Spiking Transformer (4)^(assumed mapping),1.01,0.00,1.56,25.9,26.3,11.4 nJ

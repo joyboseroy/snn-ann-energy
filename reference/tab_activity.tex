@@ -1,0 +1,24 @@
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Pair & Spiking version & $T$ & conv. & spiking & $r$ & $d$ & $u$ \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Images, matched: test accuracy in per cent}}\\
+MLP & converted & 8--16 & 93.7 & 93.1 & 0.48 & 0.14 & 0.026 \\
+MLP & trained, rate & 1--2 & 93.7 & 93.5 & 0.31 & 0.00 & 0.003 \\
+MLP & trained, direct & 1--2 & 93.7 & 93.4 & 0.12 & 0.14 & 0.003 \\
+CNN & converted & 16--32 & 95.7 & 95.1 & 1.47 & 0.03 & 0.216 \\
+CNN & trained, rate & 1 & 95.7 & 95.1 & 0.13 & 0.00 & 0.010 \\
+CNN & trained, direct & 1--2 & 95.7 & 95.1 & 0.14 & 0.03 & 0.013 \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Digits row by row, not matched: test accuracy in per cent}}\\
+RNN & trained, direct & 1 & 95.3 & 92.5 & 0.16 & 0.02 & 0.003 \\
+LSTM & trained, direct & 1 & 95.6 & 94.2 & 0.27 & 0.03 & 0.008 \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Text, not matched: test bits per character, lower is better}}\\
+LSTM & hybrid spiking LSTM & 1 & 2.40 & 2.62 & 0.40 & 0.00 & 0.004 \\
+RNN & recurrent LIF & 1 & 2.46 & 2.89 & 0.43 & 0.00 & 0.003 \\
+Transformer & spiking & 1 & 2.50 & 2.87 & 0.20 & 0.00 & 0.006 \\
+Transformer & spiking & 2 & 2.50 & 2.79 & 0.46 & 0.00 & 0.013 \\
+Transformer & spiking & 4 & 2.50 & 2.70 & 1.01 & 0.00 & 0.026 \\
+\bottomrule
+\end{tabular}

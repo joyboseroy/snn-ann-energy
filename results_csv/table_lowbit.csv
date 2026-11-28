@@ -1,0 +1,12 @@
+Pair,Network,Penalty,b or T,Test,Operations
+,,,(seeds),(%),(thousand)
+MLP,"conventional, 8-bit activations",no,8,93.7,78.0
+,"conventional, fewest operations",no,"1, 1, 1",93.9,59.9
+,"conventional, fewest operations",yes,"1, 1, 1",93.0,46.3
+,"spiking, fewest operations",no,"1, 1, 2",93.4,72.3
+,"spiking, fewest operations",yes,"4, 1, 2",92.6,50.9
+CNN,"conventional, 8-bit activations",no,8,96.1,159.6
+,"conventional, fewest operations",no,"1, 1, 2",95.7,75.4
+,"conventional, fewest operations",yes,"1, 1, 2",96.1,53.0
+,"spiking, fewest operations",no,"1, 1, 2",95.1,81.2
+,"spiking, fewest operations",yes,"1, 1, 4",94.9,66.5

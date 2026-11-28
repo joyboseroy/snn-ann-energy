@@ -1,0 +1,8 @@
+Pair,Network,Test,Cell reads A,Read-outs C
+,,(%),(thousand),(thousand)
+MLP,"conventional, 8-bit",93.7,389,4.2
+,"conventional, 1-bit",93.9,217,2.3
+,"spiking, T=2",93.7,244,2.6
+CNN,"conventional, 8-bit",96.1,678,38.7
+,"conventional, 2-bit",96.4,203,28.5
+,"spiking, T=2",96.2,192,28.5

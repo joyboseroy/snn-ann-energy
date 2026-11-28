@@ -1,0 +1,6 @@
+,,Test accuracy (%),,,Vector instructions,,Scalar,
+Pair,Spiking version,same shape,spiking,equal,same shape,equal accuracy,same shape,equal accuracy
+MLP,"trained, rate",93.9,93.3,94.0,0.89 (0.81-0.95),1.84 (1.74-1.90),0.64 (0.60-0.67),1.50 (1.24-1.64)
+MLP,"trained, direct",93.9,94.0,94.0,0.95 (0.91-0.98),1.98 (1.96-1.98),0.91 (0.89-0.93),2.12 (1.85-2.26)
+CNN,"trained, rate",96.5,95.8,96.6,1.02 (1.01-1.04),1.03 (0.93-1.19),0.51 (0.42-0.65),0.80 (0.68-1.00)
+CNN,"trained, direct",96.5,96.1,96.5,0.96 (0.96-0.96),0.95 (0.84-1.09),0.49 (0.43-0.61),0.75 (0.49-1.09)

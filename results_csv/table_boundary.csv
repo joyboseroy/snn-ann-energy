@@ -1,0 +1,18 @@
+Setting,What was found,Kind of evidence
+An advantage for spikes remained,,
+A chip with a cheap synaptic operation (Tianjic's figures),"Trained spiking CNNs and the directly coded MLP have break-even energies of 0.19 to 0.22 pJ, below the 0.4 to 1.0 pJ of efficient accelerators, when neither side is pruned","Modelled, from peak ratings (Section 8)"
+A small job handled one input at a time,"On keyword spotting with the same layer sizes, Loihi used 5.6 to 110 times less energy than four conventional devices; the effect of spikes is mixed with that of a small, low-power device",Reported: energy measured by others (Section 8.1)
+"Event-camera input, both networks on one chip design","A spiking motion-estimation network used about three quarters of the energy per frame of a nearly identical conventional one with 16-bit values, at similar error",Reported: chip-design simulation by others (Section 8.1)
+A processor without vector instructions,"Trained spiking CNNs took 0.60 to 0.72 of the time of equally accurate conventional ones, and 0.75 to 0.80 with learning rates chosen",Measured: run time (Section 6.2)
+A recurrent unit with learned decay and threshold,0.61 (vector) and 0.31 (scalar) of the time of the smallest conventional network at least as accurate; 1.24 and 0.97 against one within a point,Measured: run time (Section 7)
+The conventional side matched or removed it,,
+"Still images, one timestep",Conventional networks with few-bit activations needed no more operations; the spiking ones performed 1.08 to 1.21 times as many,Counted (Section 7)
+Image pairs with both sides pruned,"The spiking lead in operations largely vanished; only the directly coded CNN still did less, 0.88 times as much. If zeros cost nothing to skip, every break-even energy on Tianjic's figures is 1.36 pJ or more, above the accelerators' range","Counted, modelled (Section 6.3, Table 28)"
+A recurrent text model at equal quality,"The 256-unit spiking GRU performed 1.7 times the operations of the smallest 8-bit network and 2.0 times those of the delta network, and took longer than both","Measured, counted (Section 5)"
+Many timesteps (converted networks),Slower than the conventional networks in every case,Measured: run time (Section 6.2)
+Loihi's or TrueNorth's figures against an efficient accelerator,No pair has a break-even energy below the accelerators' range,Modelled (Section 8)
+Sequences processed in batches,"With 64 sequences at once, an embedded GPU spent about a tenth of the energy of Loihi 2 on a state space model whose events carry numbers",Reported: energy measured by others (Section 8.1)
+Open,,
+The same shape on one microcontroller,"A spiking MLP used 2.8 to 4.8 times less energy than a conventional one, at 91 to 97% accuracy against 99%",Reported: energy measured by others (Section 8.1)
+Language models,"Reading fewer weight bytes needs TfB<1, and fewer cache bytes needs T<8; none of the studies cited shows this at equal quality in measured energy",Calculated (Section 9)
+Our own pairs on event inputs; measured energy of matched pairs with every applicable step of the ladder,Not tested,None

@@ -1,0 +1,5 @@
+Pairs,Fewer bits,Zeros skipped,Smaller or pruned,Delta,Matched at same shape
+"MLP, CNN (images)",8-bit; 1-4 bit activations,yes,sized; pruned,n/a,yes
+"RNN, LSTM (digit rows)",8-bit,yes,sized,no,"one RNN, narrowly"
+GRU (text),8-bit,yes,sized,yes,no
+"RNN, LSTM, Transformer (text)",8-bit quality check only,no,no,no,no

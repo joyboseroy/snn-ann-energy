@@ -1,0 +1,218 @@
+[
+ {
+  "seed": 0,
+  "arch": "mlp",
+  "T": 4,
+  "val": 0.506
+ },
+ {
+  "seed": 0,
+  "arch": "mlp",
+  "T": 8,
+  "val": 0.934
+ },
+ {
+  "seed": 0,
+  "arch": "mlp",
+  "T": 16,
+  "val": 0.942
+ },
+ {
+  "seed": 0,
+  "arch": "mlp",
+  "T": 32,
+  "val": 0.944
+ },
+ {
+  "seed": 0,
+  "arch": "mlp",
+  "T": 64,
+  "val": 0.946
+ },
+ {
+  "seed": 0,
+  "arch": "mlp",
+  "T": 128,
+  "val": 0.944
+ },
+ {
+  "seed": 0,
+  "arch": "cnn",
+  "T": 4,
+  "val": 0.1
+ },
+ {
+  "seed": 0,
+  "arch": "cnn",
+  "T": 8,
+  "val": 0.846
+ },
+ {
+  "seed": 0,
+  "arch": "cnn",
+  "T": 16,
+  "val": 0.952
+ },
+ {
+  "seed": 0,
+  "arch": "cnn",
+  "T": 32,
+  "val": 0.952
+ },
+ {
+  "seed": 0,
+  "arch": "cnn",
+  "T": 64,
+  "val": 0.956
+ },
+ {
+  "seed": 0,
+  "arch": "cnn",
+  "T": 128,
+  "val": 0.956
+ },
+ {
+  "seed": 1,
+  "arch": "mlp",
+  "T": 4,
+  "val": 0.536
+ },
+ {
+  "seed": 1,
+  "arch": "mlp",
+  "T": 8,
+  "val": 0.94
+ },
+ {
+  "seed": 1,
+  "arch": "mlp",
+  "T": 16,
+  "val": 0.942
+ },
+ {
+  "seed": 1,
+  "arch": "mlp",
+  "T": 32,
+  "val": 0.94
+ },
+ {
+  "seed": 1,
+  "arch": "mlp",
+  "T": 64,
+  "val": 0.94
+ },
+ {
+  "seed": 1,
+  "arch": "mlp",
+  "T": 128,
+  "val": 0.942
+ },
+ {
+  "seed": 1,
+  "arch": "cnn",
+  "T": 4,
+  "val": 0.1
+ },
+ {
+  "seed": 1,
+  "arch": "cnn",
+  "T": 8,
+  "val": 0.828
+ },
+ {
+  "seed": 1,
+  "arch": "cnn",
+  "T": 16,
+  "val": 0.936
+ },
+ {
+  "seed": 1,
+  "arch": "cnn",
+  "T": 32,
+  "val": 0.956
+ },
+ {
+  "seed": 1,
+  "arch": "cnn",
+  "T": 64,
+  "val": 0.956
+ },
+ {
+  "seed": 1,
+  "arch": "cnn",
+  "T": 128,
+  "val": 0.96
+ },
+ {
+  "seed": 2,
+  "arch": "mlp",
+  "T": 4,
+  "val": 0.518
+ },
+ {
+  "seed": 2,
+  "arch": "mlp",
+  "T": 8,
+  "val": 0.936
+ },
+ {
+  "seed": 2,
+  "arch": "mlp",
+  "T": 16,
+  "val": 0.942
+ },
+ {
+  "seed": 2,
+  "arch": "mlp",
+  "T": 32,
+  "val": 0.948
+ },
+ {
+  "seed": 2,
+  "arch": "mlp",
+  "T": 64,
+  "val": 0.948
+ },
+ {
+  "seed": 2,
+  "arch": "mlp",
+  "T": 128,
+  "val": 0.948
+ },
+ {
+  "seed": 2,
+  "arch": "cnn",
+  "T": 4,
+  "val": 0.1
+ },
+ {
+  "seed": 2,
+  "arch": "cnn",
+  "T": 8,
+  "val": 0.868
+ },
+ {
+  "seed": 2,
+  "arch": "cnn",
+  "T": 16,
+  "val": 0.958
+ },
+ {
+  "seed": 2,
+  "arch": "cnn",
+  "T": 32,
+  "val": 0.962
+ },
+ {
+  "seed": 2,
+  "arch": "cnn",
+  "T": 64,
+  "val": 0.962
+ },
+ {
+  "seed": 2,
+  "arch": "cnn",
+  "T": 128,
+  "val": 0.962
+ }
+]

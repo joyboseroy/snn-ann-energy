@@ -1,0 +1,18 @@
+Step,In this paper
+A. Fix the job,
+"1. Same task, data and boundary of measurement",Yes
+"2. Quality of both sides, and a stated margin",Yes; failures reported
+3. Same architecture where possible,"Yes, with listed exceptions"
+B. Give the conventional side its savings,
+4. Fewer bits,8-bit; few-bit for images
+5. Skipping zeros,Yes
+6. Smaller or pruned model,Sized; pruned for image counts; not both
+7. Passing on only changes,GRU only
+C. Count what each side does,
+8. Timesteps and spike-triggered operations,Yes
+9. Neuron updates and remaining dense arithmetic,Counted
+10. Memory traffic,GRU weight bytes; language-model calculation
+D. Cost it,
+11. Energy per operation on both machines,"Published figures, not measured"
+"12. Idle power, communication, input and output",Equation 5 and published data only
+13. Measured energy per input at equal quality,No

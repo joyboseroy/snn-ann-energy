@@ -1,0 +1,6 @@
+Label,Quantities,Sections
+Measured,"By us: quality on test data and run time, never energy",5-7
+Counted,"Operations, spikes and weight bytes read",5-7
+Calculated,Bytes read per token by language models,9
+Modelled,Chip energy: our counts times published energy per operation,"5, 8"
+Reported,"By others: energy and power of chips and systems, measured or simulated","8, 9"

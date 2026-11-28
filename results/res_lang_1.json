@@ -1,0 +1,75 @@
+{
+ "seed": 1,
+ "runs": [
+  {
+   "model": "lstm",
+   "val_bpc": 2.286770111846619,
+   "bpc": 2.425419768708718,
+   "steps": 1500,
+   "params": 350593,
+   "dense_macs": 346112.0,
+   "sops": 0.0,
+   "attn_sops": 0.0,
+   "updates": 0.0,
+   "spikes": 0.0,
+   "rate": null,
+   "seconds": 218.84613490104675
+  },
+  {
+   "model": "slstm",
+   "val_bpc": 2.52288851745954,
+   "bpc": 2.610963283086189,
+   "steps": 1500,
+   "params": 350914,
+   "dense_macs": 0.0,
+   "sops": 139141.54116666666,
+   "attn_sops": 0.0,
+   "updates": 1344.0,
+   "spikes": 130.55766666666668,
+   "rate": 0.40799270833333334,
+   "seconds": 843.3080041408539
+  },
+  {
+   "model": "rnn",
+   "val_bpc": 2.3499921538671606,
+   "bpc": 2.4502659380894705,
+   "steps": 1500,
+   "params": 103041,
+   "dense_macs": 98560.0,
+   "sops": 0.0,
+   "attn_sops": 0.0,
+   "updates": 0.0,
+   "spikes": 0.0,
+   "rate": null,
+   "seconds": 207.96603870391846
+  },
+  {
+   "model": "rsnn",
+   "val_bpc": 2.856927788483057,
+   "bpc": 2.8956417462477035,
+   "steps": 1500,
+   "params": 103361,
+   "dense_macs": 0.0,
+   "sops": 43922.3705,
+   "attn_sops": 0.0,
+   "updates": 320.0,
+   "spikes": 144.01866666666666,
+   "rate": 0.45005833333333334,
+   "seconds": 241.58853244781494
+  },
+  {
+   "model": "tf",
+   "val_bpc": 2.217636682425792,
+   "bpc": 2.5025465439107473,
+   "steps": 2000,
+   "params": 421697,
+   "dense_macs": 418176.0,
+   "sops": 0.0,
+   "attn_sops": 0.0,
+   "updates": 0.0,
+   "spikes": 0.0,
+   "rate": null,
+   "seconds": 119.92592549324036
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.19\columnwidth}>{\raggedright\arraybackslash}p{0.34\columnwidth}>{\raggedright\arraybackslash}p{0.37\columnwidth}@{}}
+\toprule
+Tool & Compared & Outcome \\
+\midrule
+Brian 2 & LIF MLP, $T=4$, 100 images & all 51,200 spike counts, outputs and operations equal \\
+Brian 2 & Izhikevich MLP, $T=8$, 100 images & all 51,200 spike counts, outputs and operations equal \\
+Brian 2 & STDP rule, 20 units, 30 images & all 600 spike counts equal; weights equal to rounding \\
+SpikingJelly & LIF MLP and CNN, $T=4$, 1,000 images & same predictions and spike counts \\
+NeuroBench & operation counts of those networks & additions and multiply-accumulates equal ours \\
+snnTorch & the same networks & same prediction on 998 and 995 images; reset differs \\
+NengoLoihi & converted MLP, 8 to 128 steps, 1,000 images & Table~\ref{tab:loihi} \\
+\bottomrule
+\end{tabular}

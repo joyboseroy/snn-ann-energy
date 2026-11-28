@@ -1,0 +1,7 @@
+Pair,Unit,T (seeds),Test (%),r,d,Firing share
+MLP,conventional,-,93.7,-,-,-
+,LIF,"1, 1, 2",93.4,0.12,0.14,0.41
+,Izhikevich,"1, 1, 2",93.9,0.12,0.14,0.38
+CNN,conventional,-,95.7,-,-,-
+,LIF,"1, 1, 2",95.1,0.14,0.03,0.11
+,Izhikevich,"2, 1, 2",96.0,0.15,0.03,0.10

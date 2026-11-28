@@ -1,0 +1,8 @@
+Pair,"Parameters, conventional and spiking",What differs besides the spikes,Quality matched?
+"MLP, images","268,800 and 268,800","Integrate-and-fire units (leaky in the trained versions) with threshold 1, run over T steps, replace ReLU; converted weights are rescaled; direct coding takes real pixel values","Yes, within 1 point"
+"CNN, images","206,992 and 206,992",As for the MLP,"Yes, within 1 point"
+"RNN, digits by row","75,264 and 75,264",Leaky integrate-and-fire units replace the hyperbolic tangent,"No, 2.8 points"
+"Hybrid spiking LSTM, digits by row","81,664 and 81,792",The unit output is a spike with a learned threshold; gates and cell state stay real,"No, 1.4 points"
+"RNN, text","103,041 and 103,361",Leaky integrate-and-fire units with carried state and reset replace the hyperbolic tangent; input values are spikes,"No, 0.44 bits worse"
+"Hybrid spiking LSTM, text","350,593 and 350,914",Inputs and outputs are spikes with learned thresholds; gates and cell state stay real,"No, 0.22 bits worse"
+"Transformer, text","421,697 and 422,721","T timesteps; attention counts coinciding spikes, with no softmax and with distance weighting; no bias terms; batch normalisation and spiking units replace layer normalisation and GELU; wider surrogate gradient","No, 0.20 to 0.38 bits worse"

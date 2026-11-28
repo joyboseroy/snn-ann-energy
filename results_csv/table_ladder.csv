@@ -1,0 +1,17 @@
+,Vector instructions,,,,Scalar,,,
+,MLP,CNN,RNN,LSTM,MLP,CNN,RNN,LSTM
+"Non-spiking network, microseconds per image",,,,,,,,
+32-bit floating point,7.6,20.0,64.4,72.6,88.8,175,691,761
+"8-bit, every weight used",1.8,7.1,19.8,29.0,71.6,145,604,697
+"8-bit, best routine per layer",1.1,6.8,19.2,27.5,29.8,115,487,571
+"Time of the spiking network (trained, direct) divided by the time of",,,,,,,,
+the 32-bit floating-point network,0.17,0.38,0.14,0.31,0.30,0.37,0.20,0.31
+"the 8-bit network, every weight used",0.70,1.07,0.45,0.78,0.38,0.45,0.23,0.33
+"the 8-bit network, best routine per layer",1.17,1.12,0.46,0.82,0.90,0.57,0.28,0.41
+a narrower 8-bit network of equal accuracy,1.87,1.10,1.59,2.36,1.78,0.72,1.56,1.28
+"The same spiking network with every weight visited, divided by the best 8-bit one",,,,,,,,
+clocked execution,1.89,1.29,0.89,1.00,2.67,1.63,1.20,1.21
+From the runs with random spikes,,,,,,,,
+time ratio per operation,3.7,1.0,1.5,1.2,2.5,2.2,1.0,0.8
+"break-even r, T=1",0.02,0.04,>0.87,>0.79,0.21,0.39,>0.87,>0.79
+"break-even r, T=4",none,none,0.10,none,0.11,0.27,0.73,0.55

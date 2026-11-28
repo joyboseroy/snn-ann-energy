@@ -1,0 +1,9 @@
+Conventional network,Size,Test (%),r,Time ratio,
+,,,,vector,scalar
+Learned decay and threshold,,,,,
+Same shape,256 units,95.3,0.09,0.38,0.17
+At least as accurate,192 units,94.8,0.15,0.61,0.31
+Within one point,96 leaky units,94.0,0.51,1.24,0.97
+"Decay 0.5, as in Appendix B.3",,,,,
+Same shape,256 units,95.3,0.16,0.49,0.27
+At least as accurate,64 units,93.2,1.83,2.12,2.81

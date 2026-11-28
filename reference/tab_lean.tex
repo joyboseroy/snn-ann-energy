@@ -1,0 +1,13 @@
+\begin{tabular}{@{}llccrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Weights removed (\%)} & \multicolumn{2}{c}{Test accuracy (\%)} & \multicolumn{1}{c}{Op. ratio} & \multicolumn{2}{c}{$e^{*}$ (pJ)} \\
+Pair & Spiking version & conv. & spiking & conv. & spiking & pruned &  Tianjic & Loihi \\
+\midrule
+MLP & converted & 80--90 & 70--80 & 94.2 & 93.0 & 2.74 & 4.22 & 102 \\
+MLP & trained, rate & 80--90 & 50--80 & 94.2 & 93.3 & 2.30 & 3.54 & 60.6 \\
+MLP & trained, direct & 80--90 & 50--80 & 94.2 & 92.9 & 2.29 & 3.52 & 58.7 \\
+CNN & converted & 80 & 70--80 & 95.5 & 94.8 & 5.02 & 7.73 & 402 \\
+CNN & trained, rate & 80 & 0--70 & 95.5 & 94.5 & 1.27 & 1.96 & 43.2 \\
+CNN & trained, direct & 80 & 70 & 95.5 & 95.4 & 0.88 & 1.36 & 38.3 \\
+\bottomrule
+\end{tabular}
