@@ -1,0 +1,2 @@
+--kind ann --H 128 --seed 0 --data input.txt --outdir tune --steps 1000 --ft 200 --lr 3.2e-2 --tag _lr32e-3
+--kind snn --H 256 --seed 0 --data input.txt --outdir tune --steps 1000 --ft 200 --k 2 --lr 1.6e-2 --tag _k2_lr16

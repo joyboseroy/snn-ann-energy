@@ -1,0 +1,75 @@
+--kind ann --H 256 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 192 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 128 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 96 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 64 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 48 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 32 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 16 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 256 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 192 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 128 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 96 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 64 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 48 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 32 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 16 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 256 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 192 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 128 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 96 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 64 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 48 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 32 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind ann --H 16 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind snn --H 512 --T 1 --seed 0 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 256 --T 2 --seed 0 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 256 --T 1 --seed 0 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 128 --T 1 --seed 0 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 64 --T 1 --seed 0 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 512 --T 1 --seed 1 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 256 --T 2 --seed 1 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 256 --T 1 --seed 1 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 128 --T 1 --seed 1 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 64 --T 1 --seed 1 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 512 --T 1 --seed 2 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 256 --T 2 --seed 2 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 256 --T 1 --seed 2 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 128 --T 1 --seed 2 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind snn --H 64 --T 1 --seed 2 --data input.txt --outdir runs --lr 8e-3 --k 2
+--kind delta --H 256 --theta 0.04 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.12 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.25 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.5 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.04 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.12 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.25 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.5 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.04 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.12 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.25 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.5 --seed 0 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.04 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.12 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.25 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.5 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.04 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.12 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.25 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.5 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.04 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.12 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.25 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.5 --seed 1 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.04 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.12 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.25 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 256 --theta 0.5 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.04 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.12 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.25 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 128 --theta 0.5 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.04 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.12 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.25 --seed 2 --data input.txt --outdir runs --lr 1.6e-2
+--kind delta --H 64 --theta 0.5 --seed 2 --data input.txt --outdir runs --lr 1.6e-2

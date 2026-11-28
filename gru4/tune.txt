@@ -1,0 +1,8 @@
+--kind snn --H 256 --seed 0 --data input.txt --outdir tune --steps 1000 --ft 200 --k 2 --lr 4e-3 --tag _k2_lr4
+--kind snn --H 256 --seed 0 --data input.txt --outdir tune --steps 1000 --ft 200 --k 5 --lr 4e-3 --tag _k5_lr4
+--kind snn --H 256 --seed 0 --data input.txt --outdir tune --steps 1000 --ft 200 --k 10 --lr 4e-3 --tag _k10_lr4
+--kind snn --H 256 --seed 0 --data input.txt --outdir tune --steps 1000 --ft 200 --k 5 --lr 2e-3 --tag _k5_lr2e-3
+--kind snn --H 256 --seed 0 --data input.txt --outdir tune --steps 1000 --ft 200 --k 5 --lr 8e-3 --tag _k5_lr8e-3
+--kind ann --H 128 --seed 0 --data input.txt --outdir tune --steps 1000 --ft 200 --lr 2e-3 --tag _lr2e-3
+--kind ann --H 128 --seed 0 --data input.txt --outdir tune --steps 1000 --ft 200 --lr 4e-3 --tag _lr4e-3
+--kind ann --H 128 --seed 0 --data input.txt --outdir tune --steps 1000 --ft 200 --lr 8e-3 --tag _lr8e-3
