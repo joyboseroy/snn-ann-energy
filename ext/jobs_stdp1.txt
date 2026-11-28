@@ -1,0 +1,48 @@
+tune_stdp_N100_th10_tp0.1_e0.01_x0.2 stdp --units 100 --theta0 10 --theta-plus 0.1 --eta 0.01 --x-tar 0.2 --seed 0
+tune_stdp_N100_th10_tp0.1_e0.01_x0.4 stdp --units 100 --theta0 10 --theta-plus 0.1 --eta 0.01 --x-tar 0.4 --seed 0
+tune_stdp_N100_th10_tp0.1_e0.05_x0.2 stdp --units 100 --theta0 10 --theta-plus 0.1 --eta 0.05 --x-tar 0.2 --seed 0
+tune_stdp_N100_th10_tp0.1_e0.05_x0.4 stdp --units 100 --theta0 10 --theta-plus 0.1 --eta 0.05 --x-tar 0.4 --seed 0
+tune_stdp_N100_th10_tp0.5_e0.01_x0.2 stdp --units 100 --theta0 10 --theta-plus 0.5 --eta 0.01 --x-tar 0.2 --seed 0
+tune_stdp_N100_th10_tp0.5_e0.01_x0.4 stdp --units 100 --theta0 10 --theta-plus 0.5 --eta 0.01 --x-tar 0.4 --seed 0
+tune_stdp_N100_th10_tp0.5_e0.05_x0.2 stdp --units 100 --theta0 10 --theta-plus 0.5 --eta 0.05 --x-tar 0.2 --seed 0
+tune_stdp_N100_th10_tp0.5_e0.05_x0.4 stdp --units 100 --theta0 10 --theta-plus 0.5 --eta 0.05 --x-tar 0.4 --seed 0
+tune_stdp_N100_th10_tp2.0_e0.01_x0.2 stdp --units 100 --theta0 10 --theta-plus 2.0 --eta 0.01 --x-tar 0.2 --seed 0
+tune_stdp_N100_th10_tp2.0_e0.01_x0.4 stdp --units 100 --theta0 10 --theta-plus 2.0 --eta 0.01 --x-tar 0.4 --seed 0
+tune_stdp_N100_th10_tp2.0_e0.05_x0.2 stdp --units 100 --theta0 10 --theta-plus 2.0 --eta 0.05 --x-tar 0.2 --seed 0
+tune_stdp_N100_th10_tp2.0_e0.05_x0.4 stdp --units 100 --theta0 10 --theta-plus 2.0 --eta 0.05 --x-tar 0.4 --seed 0
+tune_stdp_N100_th20_tp0.1_e0.01_x0.2 stdp --units 100 --theta0 20 --theta-plus 0.1 --eta 0.01 --x-tar 0.2 --seed 0
+tune_stdp_N100_th20_tp0.1_e0.01_x0.4 stdp --units 100 --theta0 20 --theta-plus 0.1 --eta 0.01 --x-tar 0.4 --seed 0
+tune_stdp_N100_th20_tp0.1_e0.05_x0.2 stdp --units 100 --theta0 20 --theta-plus 0.1 --eta 0.05 --x-tar 0.2 --seed 0
+tune_stdp_N100_th20_tp0.1_e0.05_x0.4 stdp --units 100 --theta0 20 --theta-plus 0.1 --eta 0.05 --x-tar 0.4 --seed 0
+tune_stdp_N100_th20_tp0.5_e0.01_x0.2 stdp --units 100 --theta0 20 --theta-plus 0.5 --eta 0.01 --x-tar 0.2 --seed 0
+tune_stdp_N100_th20_tp0.5_e0.01_x0.4 stdp --units 100 --theta0 20 --theta-plus 0.5 --eta 0.01 --x-tar 0.4 --seed 0
+tune_stdp_N100_th20_tp0.5_e0.05_x0.2 stdp --units 100 --theta0 20 --theta-plus 0.5 --eta 0.05 --x-tar 0.2 --seed 0
+tune_stdp_N100_th20_tp0.5_e0.05_x0.4 stdp --units 100 --theta0 20 --theta-plus 0.5 --eta 0.05 --x-tar 0.4 --seed 0
+tune_stdp_N100_th20_tp2.0_e0.01_x0.2 stdp --units 100 --theta0 20 --theta-plus 2.0 --eta 0.01 --x-tar 0.2 --seed 0
+tune_stdp_N100_th20_tp2.0_e0.01_x0.4 stdp --units 100 --theta0 20 --theta-plus 2.0 --eta 0.01 --x-tar 0.4 --seed 0
+tune_stdp_N100_th20_tp2.0_e0.05_x0.2 stdp --units 100 --theta0 20 --theta-plus 2.0 --eta 0.05 --x-tar 0.2 --seed 0
+tune_stdp_N100_th20_tp2.0_e0.05_x0.4 stdp --units 100 --theta0 20 --theta-plus 2.0 --eta 0.05 --x-tar 0.4 --seed 0
+tune_stdp_N100_th30_tp0.1_e0.01_x0.2 stdp --units 100 --theta0 30 --theta-plus 0.1 --eta 0.01 --x-tar 0.2 --seed 0
+tune_stdp_N100_th30_tp0.1_e0.01_x0.4 stdp --units 100 --theta0 30 --theta-plus 0.1 --eta 0.01 --x-tar 0.4 --seed 0
+tune_stdp_N100_th30_tp0.1_e0.05_x0.2 stdp --units 100 --theta0 30 --theta-plus 0.1 --eta 0.05 --x-tar 0.2 --seed 0
+tune_stdp_N100_th30_tp0.1_e0.05_x0.4 stdp --units 100 --theta0 30 --theta-plus 0.1 --eta 0.05 --x-tar 0.4 --seed 0
+tune_stdp_N100_th30_tp0.5_e0.01_x0.2 stdp --units 100 --theta0 30 --theta-plus 0.5 --eta 0.01 --x-tar 0.2 --seed 0
+tune_stdp_N100_th30_tp0.5_e0.01_x0.4 stdp --units 100 --theta0 30 --theta-plus 0.5 --eta 0.01 --x-tar 0.4 --seed 0
+tune_stdp_N100_th30_tp0.5_e0.05_x0.2 stdp --units 100 --theta0 30 --theta-plus 0.5 --eta 0.05 --x-tar 0.2 --seed 0
+tune_stdp_N100_th30_tp0.5_e0.05_x0.4 stdp --units 100 --theta0 30 --theta-plus 0.5 --eta 0.05 --x-tar 0.4 --seed 0
+tune_stdp_N100_th30_tp2.0_e0.01_x0.2 stdp --units 100 --theta0 30 --theta-plus 2.0 --eta 0.01 --x-tar 0.2 --seed 0
+tune_stdp_N100_th30_tp2.0_e0.01_x0.4 stdp --units 100 --theta0 30 --theta-plus 2.0 --eta 0.01 --x-tar 0.4 --seed 0
+tune_stdp_N100_th30_tp2.0_e0.05_x0.2 stdp --units 100 --theta0 30 --theta-plus 2.0 --eta 0.05 --x-tar 0.2 --seed 0
+tune_stdp_N100_th30_tp2.0_e0.05_x0.4 stdp --units 100 --theta0 30 --theta-plus 2.0 --eta 0.05 --x-tar 0.4 --seed 0
+tune_comp_N100_lr0.01_c0.0 comp --units 100 --lr 0.01 --conscience 0.0 --seed 0
+tune_comp_N100_lr0.01_c0.01 comp --units 100 --lr 0.01 --conscience 0.01 --seed 0
+tune_comp_N100_lr0.01_c0.1 comp --units 100 --lr 0.01 --conscience 0.1 --seed 0
+tune_comp_N100_lr0.01_c1.0 comp --units 100 --lr 0.01 --conscience 1.0 --seed 0
+tune_comp_N100_lr0.05_c0.0 comp --units 100 --lr 0.05 --conscience 0.0 --seed 0
+tune_comp_N100_lr0.05_c0.01 comp --units 100 --lr 0.05 --conscience 0.01 --seed 0
+tune_comp_N100_lr0.05_c0.1 comp --units 100 --lr 0.05 --conscience 0.1 --seed 0
+tune_comp_N100_lr0.05_c1.0 comp --units 100 --lr 0.05 --conscience 1.0 --seed 0
+tune_comp_N100_lr0.2_c0.0 comp --units 100 --lr 0.2 --conscience 0.0 --seed 0
+tune_comp_N100_lr0.2_c0.01 comp --units 100 --lr 0.2 --conscience 0.01 --seed 0
+tune_comp_N100_lr0.2_c0.1 comp --units 100 --lr 0.2 --conscience 0.1 --seed 0
+tune_comp_N100_lr0.2_c1.0 comp --units 100 --lr 0.2 --conscience 1.0 --seed 0

@@ -1,0 +1,34 @@
+tune_row_lif_lr0.003 row --unit lif --lr 0.003 --seed 0
+tune_row_lif_lr0.01 row --unit lif --lr 0.01 --seed 0
+tune_row_eprop_lr0.003 row --unit lif --eprop --lr 0.003 --seed 0
+tune_row_eprop_lr0.01 row --unit lif --eprop --lr 0.01 --seed 0
+tune_row_learn_lr0.003 row --unit lif_learn --lr 0.003 --seed 0
+tune_row_alif_b0.2_r0.7_lr0.003 row --unit alif --b0 0.2 --rho0 0.7 --lr 0.003 --seed 0
+tune_row_alif_b0.2_r0.9_lr0.003 row --unit alif --b0 0.2 --rho0 0.9 --lr 0.003 --seed 0
+tune_row_alif_b0.5_r0.7_lr0.003 row --unit alif --b0 0.5 --rho0 0.7 --lr 0.003 --seed 0
+tune_row_alif_b0.5_r0.9_lr0.003 row --unit alif --b0 0.5 --rho0 0.9 --lr 0.003 --seed 0
+tune_row_alif_b1.0_r0.7_lr0.003 row --unit alif --b0 1.0 --rho0 0.7 --lr 0.003 --seed 0
+tune_row_alif_b1.0_r0.9_lr0.003 row --unit alif --b0 1.0 --rho0 0.9 --lr 0.003 --seed 0
+tune_row_learn_lr0.01 row --unit lif_learn --lr 0.01 --seed 0
+tune_row_alif_b0.2_r0.7_lr0.01 row --unit alif --b0 0.2 --rho0 0.7 --lr 0.01 --seed 0
+tune_row_alif_b0.2_r0.9_lr0.01 row --unit alif --b0 0.2 --rho0 0.9 --lr 0.01 --seed 0
+tune_row_alif_b0.5_r0.7_lr0.01 row --unit alif --b0 0.5 --rho0 0.7 --lr 0.01 --seed 0
+tune_row_alif_b0.5_r0.9_lr0.01 row --unit alif --b0 0.5 --rho0 0.9 --lr 0.01 --seed 0
+tune_row_alif_b1.0_r0.7_lr0.01 row --unit alif --b0 1.0 --rho0 0.7 --lr 0.01 --seed 0
+tune_row_alif_b1.0_r0.9_lr0.01 row --unit alif --b0 1.0 --rho0 0.9 --lr 0.01 --seed 0
+tune_row_izh_g60_lr0.01_k1 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --seed 0 --gain 60 --lr 0.01 --per-row 1
+tune_row_izh_g60_lr0.01_k2 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --seed 0 --gain 60 --lr 0.01 --per-row 2
+tune_row_izh_g60_lr0.03_k1 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --seed 0 --gain 60 --lr 0.03 --per-row 1
+tune_row_izh_g60_lr0.03_k2 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --seed 0 --gain 60 --lr 0.03 --per-row 2
+tune_row_izh_g100_lr0.01_k1 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --seed 0 --gain 100 --lr 0.01 --per-row 1
+tune_row_izh_g100_lr0.01_k2 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --seed 0 --gain 100 --lr 0.01 --per-row 2
+tune_row_izh_g100_lr0.03_k1 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --seed 0 --gain 100 --lr 0.03 --per-row 1
+tune_row_izh_g100_lr0.03_k2 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --seed 0 --gain 100 --lr 0.03 --per-row 2
+tune_img_mlp_g30 image --arch mlp --T 4 --gain 30 --bw 0.9 --centre=-40 --seed 0
+tune_img_mlp_g60 image --arch mlp --T 4 --gain 60 --bw 0.9 --centre=-40 --seed 0
+tune_img_mlp_g100 image --arch mlp --T 4 --gain 100 --bw 0.9 --centre=-40 --seed 0
+tune_img_mlp_g150 image --arch mlp --T 4 --gain 150 --bw 0.9 --centre=-40 --seed 0
+tune_img_cnn_g30 image --arch cnn --T 4 --gain 30 --bw 0.9 --centre=-40 --seed 0
+tune_img_cnn_g60 image --arch cnn --T 4 --gain 60 --bw 0.9 --centre=-40 --seed 0
+tune_img_cnn_g100 image --arch cnn --T 4 --gain 100 --bw 0.9 --centre=-40 --seed 0
+tune_img_cnn_g150 image --arch cnn --T 4 --gain 150 --bw 0.9 --centre=-40 --seed 0

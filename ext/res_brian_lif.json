@@ -1,0 +1,13 @@
+{
+ "check": "lif",
+ "T": 4,
+ "images": 100,
+ "neurons_with_equal_count": 51200,
+ "neurons_compared": 51200,
+ "max_abs_output_difference": 0.0,
+ "sops_brian": 72154.8,
+ "sops_torch": 72154.8,
+ "spikes_brian": 685.41,
+ "acc_brian": 0.95,
+ "acc_torch": 0.95
+}

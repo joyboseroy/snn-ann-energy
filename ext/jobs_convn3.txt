@@ -1,0 +1,12 @@
+convn_H64_s0 --H 64 --lr 0.01 --seed 0 --save runs/convn_H64_s0.pt
+convn_H96_s0 --H 96 --lr 0.01 --seed 0 --save runs/convn_H96_s0.pt
+convn_H128_s0 --H 128 --lr 0.01 --seed 0 --save runs/convn_H128_s0.pt
+convn_H192_s0 --H 192 --lr 0.01 --seed 0 --save runs/convn_H192_s0.pt
+convn_H64_s1 --H 64 --lr 0.01 --seed 1 --save runs/convn_H64_s1.pt
+convn_H96_s1 --H 96 --lr 0.01 --seed 1 --save runs/convn_H96_s1.pt
+convn_H128_s1 --H 128 --lr 0.01 --seed 1 --save runs/convn_H128_s1.pt
+convn_H192_s1 --H 192 --lr 0.01 --seed 1 --save runs/convn_H192_s1.pt
+convn_H64_s2 --H 64 --lr 0.01 --seed 2 --save runs/convn_H64_s2.pt
+convn_H96_s2 --H 96 --lr 0.01 --seed 2 --save runs/convn_H96_s2.pt
+convn_H128_s2 --H 128 --lr 0.01 --seed 2 --save runs/convn_H128_s2.pt
+convn_H192_s2 --H 192 --lr 0.01 --seed 2 --save runs/convn_H192_s2.pt

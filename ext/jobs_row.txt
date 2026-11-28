@@ -1,0 +1,19 @@
+tune_img_mlp_g220 image --arch mlp --T 4 --gain 220 --bw 0.9 --centre=-40 --seed 0
+tune_img_mlp_g320 image --arch mlp --T 4 --gain 320 --bw 0.9 --centre=-40 --seed 0
+tune_img_cnn_g220 image --arch cnn --T 4 --gain 220 --bw 0.9 --centre=-40 --seed 0
+tune_img_cnn_g320 image --arch cnn --T 4 --gain 320 --bw 0.9 --centre=-40 --seed 0
+row_lif_s0 row --unit lif --lr 0.01 --seed 0 --save runs/row_lif_s0.pt
+row_learn_s0 row --unit lif_learn --lr 0.01 --seed 0 --save runs/row_learn_s0.pt
+row_alif_s0 row --unit alif --b0 0.5 --rho0 0.9 --lr 0.01 --seed 0 --save runs/row_alif_s0.pt
+row_eprop_s0 row --unit lif --eprop --lr 0.01 --seed 0 --save runs/row_eprop_s0.pt
+row_izh_s0 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --gain 60 --lr 0.03 --seed 0 --save runs/row_izh_s0.pt
+row_lif_s1 row --unit lif --lr 0.01 --seed 1 --save runs/row_lif_s1.pt
+row_learn_s1 row --unit lif_learn --lr 0.01 --seed 1 --save runs/row_learn_s1.pt
+row_alif_s1 row --unit alif --b0 0.5 --rho0 0.9 --lr 0.01 --seed 1 --save runs/row_alif_s1.pt
+row_eprop_s1 row --unit lif --eprop --lr 0.01 --seed 1 --save runs/row_eprop_s1.pt
+row_izh_s1 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --gain 60 --lr 0.03 --seed 1 --save runs/row_izh_s1.pt
+row_lif_s2 row --unit lif --lr 0.01 --seed 2 --save runs/row_lif_s2.pt
+row_learn_s2 row --unit lif_learn --lr 0.01 --seed 2 --save runs/row_learn_s2.pt
+row_alif_s2 row --unit alif --b0 0.5 --rho0 0.9 --lr 0.01 --seed 2 --save runs/row_alif_s2.pt
+row_eprop_s2 row --unit lif --eprop --lr 0.01 --seed 2 --save runs/row_eprop_s2.pt
+row_izh_s2 row --unit izh --bias 4 --centre=-40 --slope 30 --bw 0.9 --eprop --gain 60 --lr 0.03 --seed 2 --save runs/row_izh_s2.pt

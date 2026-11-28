@@ -1,0 +1,13 @@
+{
+ "check": "izh",
+ "T": 8,
+ "images": 100,
+ "neurons_with_equal_count": 51200,
+ "neurons_compared": 51200,
+ "max_abs_output_difference": 0.0,
+ "sops_brian": 200715.78,
+ "sops_torch": 200715.78,
+ "spikes_brian": 1599.93,
+ "acc_brian": 0.94,
+ "acc_torch": 0.94
+}

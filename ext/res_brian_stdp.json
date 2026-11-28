@@ -1,0 +1,12 @@
+{
+ "check": "stdp",
+ "units": 20,
+ "images": 30,
+ "T": 100,
+ "image_unit_counts_equal": 600,
+ "image_unit_counts": 600,
+ "spikes_brian": 893,
+ "spikes_numpy": 893,
+ "max_abs_weight_difference": 1.1102230246251565e-16,
+ "mean_abs_weight_change": 0.019437996771660224
+}

@@ -1,0 +1,55 @@
+{
+ "images": 1000,
+ "rows": [
+  {
+   "T": 8,
+   "emulator_acc": 0.926,
+   "emulator_spikes": 330.73,
+   "emulator_agrees_with_ours": 978,
+   "ours_acc": 0.93,
+   "ours_spikes": 407.931,
+   "float_loihi_rule_acc": 0.926,
+   "float_loihi_rule_spikes": 330.669
+  },
+  {
+   "T": 16,
+   "emulator_acc": 0.928,
+   "emulator_spikes": 873.834,
+   "emulator_agrees_with_ours": 982,
+   "ours_acc": 0.931,
+   "ours_spikes": 1092.654,
+   "float_loihi_rule_acc": 0.929,
+   "float_loihi_rule_spikes": 873.742
+  },
+  {
+   "T": 32,
+   "emulator_acc": 0.933,
+   "emulator_spikes": 1905.936,
+   "emulator_agrees_with_ours": 988,
+   "ours_acc": 0.933,
+   "ours_spikes": 2478.354,
+   "float_loihi_rule_acc": 0.932,
+   "float_loihi_rule_spikes": 1905.738
+  },
+  {
+   "T": 64,
+   "emulator_acc": 0.934,
+   "emulator_spikes": 3994.909,
+   "emulator_agrees_with_ours": 987,
+   "ours_acc": 0.935,
+   "ours_spikes": 5255.816,
+   "float_loihi_rule_acc": 0.933,
+   "float_loihi_rule_spikes": 3994.493
+  },
+  {
+   "T": 128,
+   "emulator_acc": 0.934,
+   "emulator_spikes": 8183.545,
+   "emulator_agrees_with_ours": 992,
+   "ours_acc": 0.935,
+   "ours_spikes": 10814.175,
+   "float_loihi_rule_acc": 0.936,
+   "float_loihi_rule_spikes": 8182.613
+  }
+ ]
+}

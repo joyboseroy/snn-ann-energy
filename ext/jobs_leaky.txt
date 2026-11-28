@@ -1,0 +1,16 @@
+tune_leaky_H64_sum_lr0.003 --H 64 --form sum --lr 0.003 --seed 0
+tune_leaky_H64_sum_lr0.01 --H 64 --form sum --lr 0.01 --seed 0
+tune_leaky_H64_mix_lr0.003 --H 64 --form mix --lr 0.003 --seed 0
+tune_leaky_H64_mix_lr0.01 --H 64 --form mix --lr 0.01 --seed 0
+tune_leaky_H96_sum_lr0.003 --H 96 --form sum --lr 0.003 --seed 0
+tune_leaky_H96_sum_lr0.01 --H 96 --form sum --lr 0.01 --seed 0
+tune_leaky_H96_mix_lr0.003 --H 96 --form mix --lr 0.003 --seed 0
+tune_leaky_H96_mix_lr0.01 --H 96 --form mix --lr 0.01 --seed 0
+tune_leaky_H128_sum_lr0.003 --H 128 --form sum --lr 0.003 --seed 0
+tune_leaky_H128_sum_lr0.01 --H 128 --form sum --lr 0.01 --seed 0
+tune_leaky_H128_mix_lr0.003 --H 128 --form mix --lr 0.003 --seed 0
+tune_leaky_H128_mix_lr0.01 --H 128 --form mix --lr 0.01 --seed 0
+tune_leaky_H192_sum_lr0.003 --H 192 --form sum --lr 0.003 --seed 0
+tune_leaky_H192_sum_lr0.01 --H 192 --form sum --lr 0.01 --seed 0
+tune_leaky_H192_mix_lr0.003 --H 192 --form mix --lr 0.003 --seed 0
+tune_leaky_H192_mix_lr0.01 --H 192 --form mix --lr 0.01 --seed 0

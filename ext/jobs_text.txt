@@ -1,0 +1,4 @@
+tune_text_rnn_lr0.01 --model rnn --lr 0.01 --seed 0
+tune_text_rsnn_lr0.01 --model rsnn --lr 0.01 --seed 0
+tune_text_alif_lr0.003 --model alif --lr 0.003 --seed 0
+tune_text_alif_lr0.01 --model alif --lr 0.01 --seed 0

@@ -1,0 +1,32 @@
+tune3_stdp_N100_th2_tp0.03_e0.001_ep10 stdp --units 100 --theta0 2 --theta-plus 0.03 --eta 0.001 --x-tar 0.2 --epochs 10 --seed 0
+tune3_stdp_N100_th2_tp0.03_e0.001_ep20 stdp --units 100 --theta0 2 --theta-plus 0.03 --eta 0.001 --x-tar 0.2 --epochs 20 --seed 0
+tune3_stdp_N100_th2_tp0.03_e0.003_ep10 stdp --units 100 --theta0 2 --theta-plus 0.03 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 0
+tune3_stdp_N100_th2_tp0.03_e0.003_ep20 stdp --units 100 --theta0 2 --theta-plus 0.03 --eta 0.003 --x-tar 0.2 --epochs 20 --seed 0
+tune3_stdp_N100_th2_tp0.1_e0.001_ep10 stdp --units 100 --theta0 2 --theta-plus 0.1 --eta 0.001 --x-tar 0.2 --epochs 10 --seed 0
+tune3_stdp_N100_th2_tp0.1_e0.001_ep20 stdp --units 100 --theta0 2 --theta-plus 0.1 --eta 0.001 --x-tar 0.2 --epochs 20 --seed 0
+tune3_stdp_N100_th2_tp0.1_e0.003_ep10 stdp --units 100 --theta0 2 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 0
+tune3_stdp_N100_th2_tp0.1_e0.003_ep20 stdp --units 100 --theta0 2 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 20 --seed 0
+tune3_stdp_N100_th5_tp0.03_e0.001_ep10 stdp --units 100 --theta0 5 --theta-plus 0.03 --eta 0.001 --x-tar 0.2 --epochs 10 --seed 0
+tune3_stdp_N100_th5_tp0.03_e0.001_ep20 stdp --units 100 --theta0 5 --theta-plus 0.03 --eta 0.001 --x-tar 0.2 --epochs 20 --seed 0
+tune3_stdp_N100_th5_tp0.03_e0.003_ep10 stdp --units 100 --theta0 5 --theta-plus 0.03 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 0
+tune3_stdp_N100_th5_tp0.03_e0.003_ep20 stdp --units 100 --theta0 5 --theta-plus 0.03 --eta 0.003 --x-tar 0.2 --epochs 20 --seed 0
+tune3_stdp_N100_th5_tp0.1_e0.001_ep10 stdp --units 100 --theta0 5 --theta-plus 0.1 --eta 0.001 --x-tar 0.2 --epochs 10 --seed 0
+tune3_stdp_N100_th5_tp0.1_e0.001_ep20 stdp --units 100 --theta0 5 --theta-plus 0.1 --eta 0.001 --x-tar 0.2 --epochs 20 --seed 0
+tune3_stdp_N100_th5_tp0.1_e0.003_ep10 stdp --units 100 --theta0 5 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 0
+tune3_stdp_N100_th5_tp0.1_e0.003_ep20 stdp --units 100 --theta0 5 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 20 --seed 0
+tune3_comp_N100_lr0.4_c0.003_ep10 comp --units 100 --lr 0.4 --conscience 0.003 --epochs 10 --seed 0
+tune3_comp_N100_lr0.4_c0.003_ep20 comp --units 100 --lr 0.4 --conscience 0.003 --epochs 20 --seed 0
+tune3_comp_N100_lr0.4_c0.03_ep10 comp --units 100 --lr 0.4 --conscience 0.03 --epochs 10 --seed 0
+tune3_comp_N100_lr0.4_c0.03_ep20 comp --units 100 --lr 0.4 --conscience 0.03 --epochs 20 --seed 0
+tune3_comp_N100_lr0.4_c0.1_ep10 comp --units 100 --lr 0.4 --conscience 0.1 --epochs 10 --seed 0
+tune3_comp_N100_lr0.4_c0.1_ep20 comp --units 100 --lr 0.4 --conscience 0.1 --epochs 20 --seed 0
+tune3_comp_N100_lr0.4_c0.3_ep10 comp --units 100 --lr 0.4 --conscience 0.3 --epochs 10 --seed 0
+tune3_comp_N100_lr0.4_c0.3_ep20 comp --units 100 --lr 0.4 --conscience 0.3 --epochs 20 --seed 0
+tune3_comp_N100_lr0.8_c0.003_ep10 comp --units 100 --lr 0.8 --conscience 0.003 --epochs 10 --seed 0
+tune3_comp_N100_lr0.8_c0.003_ep20 comp --units 100 --lr 0.8 --conscience 0.003 --epochs 20 --seed 0
+tune3_comp_N100_lr0.8_c0.03_ep10 comp --units 100 --lr 0.8 --conscience 0.03 --epochs 10 --seed 0
+tune3_comp_N100_lr0.8_c0.03_ep20 comp --units 100 --lr 0.8 --conscience 0.03 --epochs 20 --seed 0
+tune3_comp_N100_lr0.8_c0.1_ep10 comp --units 100 --lr 0.8 --conscience 0.1 --epochs 10 --seed 0
+tune3_comp_N100_lr0.8_c0.1_ep20 comp --units 100 --lr 0.8 --conscience 0.1 --epochs 20 --seed 0
+tune3_comp_N100_lr0.8_c0.3_ep10 comp --units 100 --lr 0.8 --conscience 0.3 --epochs 10 --seed 0
+tune3_comp_N100_lr0.8_c0.3_ep20 comp --units 100 --lr 0.8 --conscience 0.3 --epochs 20 --seed 0

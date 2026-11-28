@@ -1,0 +1,30 @@
+comp_N25_s0 comp --units 25 --lr 0.4 --conscience 0.1 --epochs 20 --seed 0
+comp_N25_s1 comp --units 25 --lr 0.4 --conscience 0.1 --epochs 20 --seed 1
+comp_N25_s2 comp --units 25 --lr 0.4 --conscience 0.1 --epochs 20 --seed 2
+comp_N50_s0 comp --units 50 --lr 0.4 --conscience 0.003 --epochs 20 --seed 0
+comp_N50_s1 comp --units 50 --lr 0.4 --conscience 0.003 --epochs 20 --seed 1
+comp_N50_s2 comp --units 50 --lr 0.4 --conscience 0.003 --epochs 20 --seed 2
+comp_N64_s0 comp --units 64 --lr 0.4 --conscience 0.003 --epochs 20 --seed 0
+comp_N64_s1 comp --units 64 --lr 0.4 --conscience 0.003 --epochs 20 --seed 1
+comp_N64_s2 comp --units 64 --lr 0.4 --conscience 0.003 --epochs 20 --seed 2
+comp_N100_s0 comp --units 100 --lr 0.8 --conscience 0.03 --epochs 20 --seed 0
+comp_N100_s1 comp --units 100 --lr 0.8 --conscience 0.03 --epochs 20 --seed 1
+comp_N100_s2 comp --units 100 --lr 0.8 --conscience 0.03 --epochs 20 --seed 2
+comp_N150_s0 comp --units 150 --lr 0.8 --conscience 0.1 --epochs 20 --seed 0
+comp_N150_s1 comp --units 150 --lr 0.8 --conscience 0.1 --epochs 20 --seed 1
+comp_N150_s2 comp --units 150 --lr 0.8 --conscience 0.1 --epochs 20 --seed 2
+comp_N200_s0 comp --units 200 --lr 0.4 --conscience 0.03 --epochs 20 --seed 0
+comp_N200_s1 comp --units 200 --lr 0.4 --conscience 0.03 --epochs 20 --seed 1
+comp_N200_s2 comp --units 200 --lr 0.4 --conscience 0.03 --epochs 20 --seed 2
+comp_N400_s0 comp --units 400 --lr 0.4 --conscience 0.003 --epochs 20 --seed 0
+comp_N400_s1 comp --units 400 --lr 0.4 --conscience 0.003 --epochs 20 --seed 1
+comp_N400_s2 comp --units 400 --lr 0.4 --conscience 0.003 --epochs 20 --seed 2
+stdp_N100_s0 stdp --units 100 --theta0 5 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 0 --save runs/stdp_N100_s0.npz
+stdp_N100_s1 stdp --units 100 --theta0 5 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 1 --save runs/stdp_N100_s1.npz
+stdp_N100_s2 stdp --units 100 --theta0 5 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 2 --save runs/stdp_N100_s2.npz
+stdp_N400_s0 stdp --units 400 --theta0 5 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 0 --save runs/stdp_N400_s0.npz
+stdp_N400_s1 stdp --units 400 --theta0 5 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 1 --save runs/stdp_N400_s1.npz
+stdp_N400_s2 stdp --units 400 --theta0 5 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 2 --save runs/stdp_N400_s2.npz
+stdp_N100_T50_s0 stdp --units 100 --T 50 --theta0 2 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 0
+stdp_N100_T50_s1 stdp --units 100 --T 50 --theta0 2 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 1
+stdp_N100_T50_s2 stdp --units 100 --T 50 --theta0 2 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 2

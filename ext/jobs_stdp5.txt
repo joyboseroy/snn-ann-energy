@@ -1,0 +1,30 @@
+tune5_stdp_N400_tp0.03_e0.003 stdp --units 400 --theta0 5 --theta-plus 0.03 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 0
+tune5_stdp_N400_tp0.03_e0.01 stdp --units 400 --theta0 5 --theta-plus 0.03 --eta 0.01 --x-tar 0.2 --epochs 10 --seed 0
+tune5_stdp_N400_tp0.1_e0.003 stdp --units 400 --theta0 5 --theta-plus 0.1 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 0
+tune5_stdp_N400_tp0.1_e0.01 stdp --units 400 --theta0 5 --theta-plus 0.1 --eta 0.01 --x-tar 0.2 --epochs 10 --seed 0
+tune5_stdp_N400_tp0.5_e0.003 stdp --units 400 --theta0 5 --theta-plus 0.5 --eta 0.003 --x-tar 0.2 --epochs 10 --seed 0
+tune5_stdp_N400_tp0.5_e0.01 stdp --units 400 --theta0 5 --theta-plus 0.5 --eta 0.01 --x-tar 0.2 --epochs 10 --seed 0
+tune5_comp_N25_lr0.4_c0.003 comp --units 25 --lr 0.4 --conscience 0.003 --epochs 20 --seed 0
+tune5_comp_N25_lr0.4_c0.03 comp --units 25 --lr 0.4 --conscience 0.03 --epochs 20 --seed 0
+tune5_comp_N25_lr0.4_c0.1 comp --units 25 --lr 0.4 --conscience 0.1 --epochs 20 --seed 0
+tune5_comp_N25_lr0.8_c0.003 comp --units 25 --lr 0.8 --conscience 0.003 --epochs 20 --seed 0
+tune5_comp_N25_lr0.8_c0.03 comp --units 25 --lr 0.8 --conscience 0.03 --epochs 20 --seed 0
+tune5_comp_N25_lr0.8_c0.1 comp --units 25 --lr 0.8 --conscience 0.1 --epochs 20 --seed 0
+tune5_comp_N50_lr0.4_c0.003 comp --units 50 --lr 0.4 --conscience 0.003 --epochs 20 --seed 0
+tune5_comp_N50_lr0.4_c0.03 comp --units 50 --lr 0.4 --conscience 0.03 --epochs 20 --seed 0
+tune5_comp_N50_lr0.4_c0.1 comp --units 50 --lr 0.4 --conscience 0.1 --epochs 20 --seed 0
+tune5_comp_N50_lr0.8_c0.003 comp --units 50 --lr 0.8 --conscience 0.003 --epochs 20 --seed 0
+tune5_comp_N50_lr0.8_c0.03 comp --units 50 --lr 0.8 --conscience 0.03 --epochs 20 --seed 0
+tune5_comp_N50_lr0.8_c0.1 comp --units 50 --lr 0.8 --conscience 0.1 --epochs 20 --seed 0
+tune5_comp_N100_lr0.4_c0.003 comp --units 100 --lr 0.4 --conscience 0.003 --epochs 20 --seed 0
+tune5_comp_N100_lr0.4_c0.03 comp --units 100 --lr 0.4 --conscience 0.03 --epochs 20 --seed 0
+tune5_comp_N100_lr0.4_c0.1 comp --units 100 --lr 0.4 --conscience 0.1 --epochs 20 --seed 0
+tune5_comp_N100_lr0.8_c0.003 comp --units 100 --lr 0.8 --conscience 0.003 --epochs 20 --seed 0
+tune5_comp_N100_lr0.8_c0.03 comp --units 100 --lr 0.8 --conscience 0.03 --epochs 20 --seed 0
+tune5_comp_N100_lr0.8_c0.1 comp --units 100 --lr 0.8 --conscience 0.1 --epochs 20 --seed 0
+tune5_comp_N400_lr0.4_c0.003 comp --units 400 --lr 0.4 --conscience 0.003 --epochs 20 --seed 0
+tune5_comp_N400_lr0.4_c0.03 comp --units 400 --lr 0.4 --conscience 0.03 --epochs 20 --seed 0
+tune5_comp_N400_lr0.4_c0.1 comp --units 400 --lr 0.4 --conscience 0.1 --epochs 20 --seed 0
+tune5_comp_N400_lr0.8_c0.003 comp --units 400 --lr 0.8 --conscience 0.003 --epochs 20 --seed 0
+tune5_comp_N400_lr0.8_c0.03 comp --units 400 --lr 0.8 --conscience 0.03 --epochs 20 --seed 0
+tune5_comp_N400_lr0.8_c0.1 comp --units 400 --lr 0.8 --conscience 0.1 --epochs 20 --seed 0

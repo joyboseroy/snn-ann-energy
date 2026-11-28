@@ -1,0 +1,74 @@
+{
+ "mlp": {
+  "ours": {
+   "acc": 0.9399999976158142,
+   "spikes": 690.99,
+   "sops": 72848.97,
+   "analog_macs": 38850.304
+  },
+  "snntorch": {
+   "acc": 0.9409999847412109,
+   "same_prediction": 998,
+   "images": 1000,
+   "spikes": 684.772
+  },
+  "spikingjelly": {
+   "acc": 0.9399999976158142,
+   "same_prediction": 1000,
+   "images": 1000,
+   "spikes": 690.99
+  },
+  "neurobench_snntorch": {
+   "ParameterCount": 268800,
+   "SynapticOperations": {
+    "Effective_MACs": 38850.304,
+    "Effective_ACs": 72786.79,
+    "Dense": 473088.0
+   }
+  },
+  "neurobench_spikingjelly": {
+   "ParameterCount": 268800,
+   "SynapticOperations": {
+    "Effective_MACs": 38850.304,
+    "Effective_ACs": 72848.97,
+    "Dense": 473088.0
+   }
+  }
+ },
+ "cnn": {
+  "ours": {
+   "acc": 0.9629999995231628,
+   "spikes": 2426.054,
+   "sops": 208110.074,
+   "analog_macs": 15147.216
+  },
+  "snntorch": {
+   "acc": 0.9629999995231628,
+   "same_prediction": 995,
+   "images": 1000,
+   "spikes": 2408.325
+  },
+  "spikingjelly": {
+   "acc": 0.9629999995231628,
+   "same_prediction": 1000,
+   "images": 1000,
+   "spikes": 2426.054
+  },
+  "neurobench_snntorch": {
+   "ParameterCount": 206992,
+   "SynapticOperations": {
+    "Effective_MACs": 15147.216,
+    "Effective_ACs": 206232.286,
+    "Dense": 1698960.0
+   }
+  },
+  "neurobench_spikingjelly": {
+   "ParameterCount": 206992,
+   "SynapticOperations": {
+    "Effective_MACs": 15147.216,
+    "Effective_ACs": 208110.074,
+    "Dense": 1698960.0
+   }
+  }
+ }
+}
